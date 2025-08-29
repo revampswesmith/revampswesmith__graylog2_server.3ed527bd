@@ -1,0 +1,14 @@
+{
+    "benchmark": "graylog2-server",
+    "passed_tests": [
+        "testConstructor",
+        "testUpdateStream",
+        "testGetStreamByName",
+        "testGetStreamById",
+        "testGetStreamByDescription"
+    ],
+    "total_tests": 5,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/graylog2-server/build/libs/graylog2-server-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/graylog2-server/stats",
+    "failed": []
+}
